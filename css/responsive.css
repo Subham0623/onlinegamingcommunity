@@ -1,0 +1,165 @@
+/* Gaming Ghar - responsive layout (min-width media queries on top of the mobile base) */
+
+/* Tablet */
+@media (min-width: 48em) {
+    .nav-toggle {
+        display: none;
+    }
+
+    .js .site-nav,
+    .site-nav {
+        display: block;
+        width: auto;
+    }
+
+    .site-nav ul {
+        flex-direction: row;
+        align-items: center;
+        gap: 1.25rem;
+        padding-top: 0;
+    }
+
+    .btn-row {
+        flex-direction: row;
+    }
+
+    .hero {
+        position: relative;
+        display: flex;
+        align-items: center;
+        min-height: 40rem;
+        overflow: hidden;
+        background: transparent;
+    }
+
+    /* page background shows through, so the image can fade into it */
+    .hero-art {
+        position: absolute;
+        inset: 0 0 0 auto;
+        width: 70%;
+        height: 100%;
+        object-position: center 15%;
+        /* fade the left and bottom edges into the page background */
+        -webkit-mask-image: linear-gradient(to bottom, #000 65%, transparent 100%), linear-gradient(to right, transparent 0%, #000 30%);
+        -webkit-mask-composite: source-in;
+        mask-image: linear-gradient(to bottom, #000 65%, transparent 100%), linear-gradient(to right, transparent 0%, #000 30%);
+        mask-composite: intersect;
+    }
+
+    .hero::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(90deg, var(--bg) 0%, rgba(39, 34, 80, .92) 40%, rgba(39, 34, 80, 0) 80%);
+    }
+
+    .hero-text {
+        position: relative;
+        z-index: 1;
+        padding: 4rem 0;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 2.2fr .8fr .8fr 1.2fr;
+    }
+
+    .footer-grid> :first-child,
+    .footer-grid> :last-child {
+        grid-column: auto;
+    }
+
+    .footer-note {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+    }
+
+    .footer-note p:last-child {
+        text-align: right;
+    }
+
+    .contact-layout {
+        grid-template-columns: minmax(15rem, .75fr) minmax(0, 1.5fr);
+        gap: 3rem;
+        padding-block: 4rem;
+    }
+
+    .contact-card {
+        padding: 2rem;
+    }
+
+    .form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem 1.25rem;
+    }
+
+    .form-field-wide {
+        grid-column: 1 / -1;
+    }
+
+    .page-hero {
+        padding: 3rem 0 2.5rem;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.5rem;
+    }
+
+    .gallery-grid li:last-child {
+        grid-column: auto;
+        width: auto;
+        justify-self: stretch;
+    }
+
+    .lightbox-content {
+        width: min(1200px, calc(100vw - 3rem));
+    }
+
+    .steps-grid,
+    .service-grid,
+    .value-grid,
+    .testimonial-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .event-card {
+        grid-template-columns: 6rem minmax(0, 1fr) 10rem;
+        align-items: start;
+        gap: 1.5rem;
+    }
+
+    .fit-grid,
+    .story-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+    }
+
+    .story-grid {
+        align-items: center;
+    }
+
+    .story-panel {
+        padding: 2rem;
+    }
+
+    .join-cta {
+        padding-block: 2.5rem;
+    }
+}
+
+/* Desktop */
+@media (min-width: 64em) {
+    .section {
+        padding: 4rem 0;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

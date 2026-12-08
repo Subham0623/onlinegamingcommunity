@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse moments from Gaming Ghar events and community game nights.">
+    <meta name="theme-color" content="#363062">
+    <title>Media | Gaming Ghar</title>
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Gaming Ghar</a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+                <span class="bars" aria-hidden="true"></span>
+            </button>
+            <nav id="site-nav" class="site-nav" aria-label="Main">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="games.html">Games</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="media.html" aria-current="page">Media</a></li>
+                    <li><a href="aboutus.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a class="btn btn-secondary btn-small" href="contact.html#contact-form">Join Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="page-bg page-bg--footer-contrast">
+        <section class="page-hero gallery-hero" aria-labelledby="page-title">
+            <div class="container">
+                <h1 id="page-title">Gallery</h1>
+                <p>Moments from the Ghar.</p>
+            </div>
+        </section>
+        <section class="container gallery-section" aria-label="Gaming Ghar photo gallery">
+            <p class="gallery-instruction">Click an image to enlarge</p>
+            <ul class="gallery-grid">
+                <li>
+                    <figure><button class="gallery-trigger" type="button" aria-label="Enlarge: Friday game night"><img
+                                class="gallery-photo" src="images/fridaygame.webp" width="1600" height="900"
+                                loading="lazy" decoding="async"
+                                alt="Player using a gaming laptop during a game night"></button>
+                        <figcaption>Friday game night</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure><button class="gallery-trigger" type="button" aria-label="Enlarge: Chess finals"><img
+                                class="gallery-photo" src="images/chessfinal.webp" width="1600" height="1067"
+                                loading="lazy" decoding="async"
+                                alt="Black-and-white chess pieces on a chessboard"></button>
+                        <figcaption>Chess finals</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure><button class="gallery-trigger" type="button" aria-label="Enlarge: Community setup"><img
+                                class="gallery-photo" src="images/communitysetup.webp" width="1600" height="1067"
+                                loading="lazy" decoding="async"
+                                alt="Two players holding controllers in front of a football game on a screen"></button>
+                        <figcaption>Community setup</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure><button class="gallery-trigger" type="button" aria-label="Enlarge: Card showdown"><img
+                                class="gallery-photo" src="images/cardshowdown.webp" width="1600" height="2400"
+                                loading="lazy" decoding="async"
+                                alt="Close-up of playing cards laid out on a table"></button>
+                        <figcaption>Card showdown</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure><button class="gallery-trigger" type="button" aria-label="Enlarge: Ludo evening"><img
+                                class="gallery-photo" src="images/ludoevening.webp" width="1600" height="1067"
+                                loading="lazy" decoding="async" alt="A colorful Ludo board and playing pieces"></button>
+                        <figcaption>Ludo evening</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure><button class="gallery-trigger" type="button" aria-label="Enlarge: Fan art corner"><img
+                                class="gallery-photo" src="images/fanart.webp" width="1600" height="1067" loading="lazy"
+                                decoding="async" alt="Artist drawing on a digital tablet"></button>
+                        <figcaption>Fan art corner</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure><button class="gallery-trigger" type="button" aria-label="Enlarge: Team photo"><img
+                                class="gallery-photo" src="images/teamphoto.webp" width="1600" height="900"
+                                loading="lazy" decoding="async"
+                                alt="Three people playing games together at an event"></button>
+                        <figcaption>Team photo</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure><button class="gallery-trigger" type="button" aria-label="Enlarge: Prize night"><img
+                                class="gallery-photo" src="images/prizenight.webp" width="1600" height="900"
+                                loading="lazy" decoding="async"
+                                alt="Two people celebrating and high-fiving over a laptop"></button>
+                        <figcaption>Prize night</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure><button class="gallery-trigger" type="button" aria-label="Enlarge: Doodle contest"><img
+                                class="gallery-photo" src="images/doodle.webp" width="1600" height="1600" loading="lazy"
+                                decoding="async" alt="Colorful pencils and a sketchbook with an illustration"></button>
+                        <figcaption>Doodle contest</figcaption>
+                    </figure>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption" aria-describedby="lightbox-position">
+        <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close image viewer">×</button>
+        <div class="lightbox-content">
+            <button class="lightbox-control" id="lightbox-previous" type="button" aria-label="Previous image"
+                aria-controls="lightbox-image">‹</button>
+            <div class="lightbox-main">
+                <div class="lightbox-image-stage">
+                    <img class="gallery-photo gallery-photo-large" id="lightbox-image" src="images/fridaygame.webp"
+                        loading="lazy" decoding="async" alt="">
+                    <p class="gallery-image-fallback" id="lightbox-fallback" role="status" aria-live="polite" hidden></p>
+                </div>
+                <div class="lightbox-meta">
+                    <p id="lightbox-caption" aria-live="polite"></p>
+                    <p id="lightbox-position" aria-live="polite"></p>
+                </div>
+            </div>
+            <button class="lightbox-control" id="lightbox-next" type="button" aria-label="Next image"
+                aria-controls="lightbox-image">›</button>
+        </div>
+    </dialog>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <section aria-labelledby="footer-brand">
+                    <h2 id="footer-brand">Gaming Ghar</h2>
+                    <p>Your home for gaming.</p>
+                    <p>Ghar (घर) = home</p>
+                </section>
+                <nav aria-labelledby="footer-explore">
+                    <h2 id="footer-explore">Explore</h2>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="games.html">Games</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="media.html" aria-current="page">Media</a></li>
+                        <li><a href="aboutus.html">About</a></li>
+                    </ul>
+                </nav>
+                <nav aria-labelledby="footer-more">
+                    <h2 id="footer-more">More</h2>
+                    <ul>
+                        <li><a href="services_offered.html">Services</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="aboutus.html#rules">House rules</a></li>
+                    </ul>
+                </nav>
+                <section aria-labelledby="footer-connect">
+                    <h2 id="footer-connect">Connect</h2>
+                    <p><a href="mailto:gamingghar@example.com">gamingghar@example.com</a></p>
+                    <ul class="social">
+                        <li><a href="https://discord.com/" aria-label="Gaming Ghar on Discord"><img
+                                    src="images/discord.png" width="24" height="24" alt="">Discord</a></li>
+                        <li><a href="https://www.instagram.com/" aria-label="Gaming Ghar on Instagram"><img
+                                    src="images/instagram.png" width="24" height="24" alt="">Instagram</a></li>
+                        <li><a href="https://www.youtube.com/" aria-label="Gaming Ghar on YouTube"><img
+                                    src="images/youtube.png" width="24" height="24" alt="">YouTube</a></li>
+                        <li><a href="https://twitter.com/" aria-label="Gaming Ghar on Twitter"><img
+                                    src="images/twitter.png" width="24" height="24" alt="">Twitter</a></li>
+                    </ul>
+                </section>
+            </div>
+            <div class="footer-note">
+                <p><small>&copy; 2026 Gaming Ghar. All rights reserved.</small></p>
+                <p><small>Sample website created for ICT726, King's Own Institute.</small></p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/form.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+
+</html>

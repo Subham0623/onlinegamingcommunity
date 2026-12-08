@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Get in touch with Gaming Ghar about games, the community, or joining in.">
+  <meta name="theme-color" content="#363062">
+  <title>Contact Gaming Ghar</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Gaming Ghar</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <span class="bars" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="aboutus.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li><a class="btn btn-secondary btn-small" href="contact.html#contact-form">Join Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-bg page-bg--footer-contrast">
+    <section class="contact-hero" aria-labelledby="page-title">
+      <div class="container">
+        <h1 id="page-title">Contact Gaming Ghar</h1>
+        <p>Questions, ideas or want to join? Come on in.</p>
+      </div>
+    </section>
+
+    <section class="container contact-layout" aria-label="Contact Gaming Ghar">
+      <aside class="contact-details" aria-labelledby="talk-title">
+        <h2 id="talk-title">Let’s talk.</h2>
+        <p class="contact-label">Email</p>
+        <p class="contact-email"><a href="mailto:gamingghar@example.com">gamingghar@example.com</a></p>
+        <p class="reply-time"><span aria-hidden="true">◷</span> We reply within 2 days</p>
+        <h3>Find us online</h3>
+        <ul class="contact-social" aria-label="Gaming Ghar social media">
+          <li><a href="https://discord.com/" target="_blank" rel="noopener noreferrer"><span
+                class="contact-social-name"><img src="images/discord.png" width="24" height="24"
+                  alt="">Discord</span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><span
+                class="contact-social-name"><img src="images/instagram.png" width="24" height="24"
+                  alt="">Instagram</span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><span
+                class="contact-social-name"><img src="images/youtube.png" width="24" height="24"
+                  alt="">YouTube</span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://twitter.com/" target="_blank" rel="noopener noreferrer"><span
+                class="contact-social-name"><img src="images/twitter.png" width="24" height="24"
+                  alt="">Twitter</span><span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </aside>
+
+      <section class="contact-card" aria-labelledby="form-title">
+        <form id="contact-form" novalidate>
+          <h2 id="form-title" tabindex="-1">Send a message</h2>
+          <p class="form-intro">All fields are required.</p>
+          <p class="form-notice" id="form-notice">This sample form does not send or store your information.</p>
+          <noscript>
+            <p class="form-error-summary">Please enable JavaScript to use this sample form. Your information will not be
+              sent or stored.</p>
+          </noscript>
+          <div class="form-error-summary" id="form-errors" role="alert" aria-live="assertive" hidden>
+            <span class="form-error-summary-icon" aria-hidden="true">×</span>
+            <span id="form-errors-text">Please correct the fields listed below.</span>
+          </div>
+
+          <fieldset id="contact-fields" disabled>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="full-name">Full name</label>
+                <input id="full-name" name="name" type="text" autocomplete="name" maxlength="100" required
+                  aria-describedby="name-error" placeholder="Your full name">
+                <span class="field-error" id="name-error" hidden>
+                  <span class="field-error-icon" aria-hidden="true">×</span>
+                  <span class="field-error-text"></span>
+                </span>
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required
+                  aria-describedby="email-error" placeholder="name@example.com">
+                <span class="field-error" id="email-error" hidden>
+                  <span class="field-error-icon" aria-hidden="true">×</span>
+                  <span class="field-error-text"></span>
+                </span>
+              </div>
+              <div class="form-field form-field-wide">
+                <label for="favourite-game">Favourite game</label>
+                <select id="favourite-game" name="favourite-game" required aria-describedby="game-error">
+                  <option value="">Choose a game</option>
+                  <option value="Solitaire">Solitaire</option>
+                  <option value="Chess">Chess</option>
+                  <option value="Football">Football</option>
+                  <option value="Other">Other</option>
+                </select>
+                <span class="field-error" id="game-error" hidden>
+                  <span class="field-error-icon" aria-hidden="true">×</span>
+                  <span class="field-error-text"></span>
+                </span>
+              </div>
+              <div class="form-field form-field-wide">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" maxlength="1200" required
+                  aria-describedby="message-error" placeholder="How can we help?"></textarea>
+                <span class="field-error" id="message-error" hidden>
+                  <span class="field-error-icon" aria-hidden="true">×</span>
+                  <span class="field-error-text"></span>
+                </span>
+              </div>
+              <div class="form-field form-field-wide consent-field">
+                <label class="checkbox-label" for="consent">
+                  <input id="consent" name="consent" type="checkbox" required aria-describedby="consent-error">
+                  <span>I agree to be contacted about my message.</span>
+                </label>
+                <span class="field-error" id="consent-error" hidden>
+                  <span class="field-error-icon" aria-hidden="true">×</span>
+                  <span class="field-error-text"></span>
+                </span>
+              </div>
+            </div>
+            <button class="btn" type="submit">Send message</button>
+          </fieldset>
+        </form>
+
+        <div class="form-success" id="form-success" role="status" aria-live="polite" hidden>
+          <h2 tabindex="-1"><span class="form-success-icon" aria-hidden="true">✔</span> Validation successful!</h2>
+          <p>
+            Your form passed the validation checks.
+            This is a demonstration only; no message was sent or stored.
+          </p>
+          <button class="btn" id="another-message" type="button">Send another message</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="footer-brand">
+          <h2 id="footer-brand">Gaming Ghar</h2>
+          <p>Your home for gaming.</p>
+          <p>Ghar (घर) = home</p>
+        </section>
+        <nav aria-labelledby="footer-explore">
+          <h2 id="footer-explore">Explore</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="games.html">Games</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="media.html">Media</a></li>
+            <li><a href="aboutus.html">About</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-more">
+          <h2 id="footer-more">More</h2>
+          <ul>
+            <li><a href="services_offered.html">Services</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+            <li><a href="aboutus.html#rules">House rules</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="footer-connect">
+          <h2 id="footer-connect">Connect</h2>
+          <p><a href="mailto:gamingghar@example.com">gamingghar@example.com</a></p>
+          <ul class="social">
+            <li><a href="https://discord.com/" aria-label="Gaming Ghar on Discord"><img src="images/discord.png"
+                  width="24" height="24" alt="">Discord</a></li>
+            <li><a href="https://www.instagram.com/" aria-label="Gaming Ghar on Instagram"><img
+                  src="images/instagram.png" width="24" height="24" alt="">Instagram</a></li>
+            <li><a href="https://www.youtube.com/" aria-label="Gaming Ghar on YouTube"><img src="images/youtube.png"
+                  width="24" height="24" alt="">YouTube</a></li>
+            <li><a href="https://twitter.com/" aria-label="Gaming Ghar on Twitter"><img src="images/twitter.png"
+                  width="24" height="24" alt="">Twitter</a></li>
+          </ul>
+        </section>
+      </div>
+      <div class="footer-note">
+        <p><small>&copy; 2026 Gaming Ghar. All rights reserved.</small></p>
+        <p><small>Sample website created for ICT726, King's Own Institute.</small></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/form.js"></script>
+</body>
+
+</html>
