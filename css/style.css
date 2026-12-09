@@ -563,6 +563,12 @@ ul {
     font-weight: 600;
 }
 
+.field-hint {
+    margin: 0 0 .45rem;
+    color: var(--muted);
+    font-size: .85rem;
+}
+
 .form-field input:not([type="checkbox"]),
 .form-field select,
 .form-field textarea {
